@@ -1,5 +1,5 @@
 # Laboratório de GitHub
-- Nome: Maria Eduarda Souza
+- Nome: Maria Eduarda Silveira de Souza
 - Curso: Ciência da Computação
 - Disciplina: INF01087
 
